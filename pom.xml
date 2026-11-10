@@ -4,14 +4,45 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>cn.craftime</groupId>
+    <groupId>org.endlessmc</groupId>
     <artifactId>Popboo</artifactId>
-    <version>1.1</version>
+    <version>${revision}</version>
     <packaging>jar</packaging>
 
     <name>Popboo</name>
+    <description>爆竹声中一命除。</description>
+    <url>https://github.com/EndlessMCOrg/Popboo/</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>OutHimic</id>
+            <name>OutHimic</name>
+            <url>https://github.com/OutHimic</url>
+        </developer>
+        <developer>
+            <id>EndlessMCOrg</id>
+            <name>EndlessMC Organization</name>
+            <url>https://github.com/EndlessMCOrg</url>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:https://github.com/EndlessMCOrg/Popboo.git</connection>
+        <developerConnection>scm:git:https://github.com/EndlessMCOrg/Popboo.git</developerConnection>
+        <url>https://github.com/EndlessMCOrg/Popboo/</url>
+    </scm>
 
     <properties>
+        <!-- 可在构建时覆盖版本号，例如：mvn clean package -Drevision=1.2.1 -->
+        <revision>1.2</revision>
         <java.version>8</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>

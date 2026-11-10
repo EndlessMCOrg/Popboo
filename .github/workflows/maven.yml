@@ -27,7 +27,7 @@ jobs:
       - name: Upload plugin JAR
         uses: actions/upload-artifact@v4
         with:
-          name: minecraft-plugin
+          name: Popboo
           path: target/*.jar          # 根据你的 Maven 打包输出路径调整
 
       # 可选：如果你需要依赖图功能（用于 Dependabot 安全更新），可以保留下面步骤

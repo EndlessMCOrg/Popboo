@@ -1,4 +1,4 @@
-package cn.craftime.popboo.compat;
+package org.endlessmc.popboo.compat;
 
 public interface ScheduledHandle {
     void cancel();

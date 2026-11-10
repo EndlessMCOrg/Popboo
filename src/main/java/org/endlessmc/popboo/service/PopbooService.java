@@ -1,4 +1,4 @@
-package cn.craftime.popboo.service;
+package org.endlessmc.popboo.service;
 
 import java.util.Map;
 import java.util.Random;
@@ -12,10 +12,10 @@ import org.bukkit.Material;
 import org.bukkit.World;
 import org.bukkit.block.Block;
 
-import cn.craftime.popboo.compat.MaterialMatcher;
-import cn.craftime.popboo.compat.ScheduledHandle;
-import cn.craftime.popboo.compat.SchedulerFacade;
-import cn.craftime.popboo.config.PopbooConfig;
+import org.endlessmc.popboo.compat.MaterialMatcher;
+import org.endlessmc.popboo.compat.ScheduledHandle;
+import org.endlessmc.popboo.compat.SchedulerFacade;
+import org.endlessmc.popboo.config.PopbooConfig;
 
 public class PopbooService {
     private final Logger logger;
@@ -109,18 +109,6 @@ public class PopbooService {
         scheduler.runLater(block.getLocation(), () -> explodeAt(block.getLocation()), 0L);
     }
 
-    public void disarm(Block block) {
-        if (block == null) return;
-        BlockKey key = BlockKey.of(block.getLocation());
-        if (key == null) return;
-        ScheduledHandle handle = armed.remove(key);
-        if (handle == null) return;
-        try {
-            handle.cancel();
-        } catch (Exception ignored) {
-        }
-    }
-
     public void debugFurnaceBurnEvent(Block furnaceBlock, Material fuelType) {
         if (furnaceBlock == null) return;
         debug("furnace_event blockType=" + furnaceBlock.getType().name() + " fuel=" + (fuelType == null ? "null" : fuelType.name()));
@@ -177,7 +165,6 @@ public class PopbooService {
         if (validateBamboo) {
             Block block = world.getBlockAt(location);
             if (!materialMatcher.isBambooBlock(block.getType())) return;
-            if (block.getType() == Material.AIR) return;
         }
         explodeAt(location);
     }

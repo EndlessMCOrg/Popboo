@@ -1,4 +1,4 @@
-package cn.craftime.popboo.listener;
+package org.endlessmc.popboo.listener;
 
 import org.bukkit.Material;
 import org.bukkit.event.EventHandler;
@@ -6,7 +6,7 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.inventory.FurnaceBurnEvent;
 import org.bukkit.inventory.ItemStack;
 
-import cn.craftime.popboo.service.PopbooService;
+import org.endlessmc.popboo.service.PopbooService;
 
 public class BambooFuelListener implements Listener {
     private final PopbooService service;

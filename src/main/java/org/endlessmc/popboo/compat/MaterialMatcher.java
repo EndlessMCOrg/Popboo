@@ -1,12 +1,8 @@
-package cn.craftime.popboo.compat;
+package org.endlessmc.popboo.compat;
 
 import org.bukkit.Material;
 
 public class MaterialMatcher {
-    public boolean isBambooRelated(Material material) {
-        return bambooReason(material) != null;
-    }
-
     public String bambooReason(Material material) {
         if (material == null) return null;
         String name = material.name();
@@ -16,10 +12,6 @@ public class MaterialMatcher {
     }
 
     public boolean isBambooBlock(Material material) {
-        return isBambooRelated(material);
-    }
-
-    public boolean isBambooFuel(Material material) {
-        return isBambooRelated(material);
+        return bambooReason(material) != null;
     }
 }

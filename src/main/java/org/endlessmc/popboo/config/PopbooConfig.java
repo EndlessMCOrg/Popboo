@@ -1,4 +1,4 @@
-package cn.craftime.popboo.config;
+package org.endlessmc.popboo.config;
 
 import org.bukkit.configuration.file.FileConfiguration;
 

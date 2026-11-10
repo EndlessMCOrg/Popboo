@@ -1,9 +1,10 @@
 name: Popboo
-version: '1.0-SNAPSHOT'
-main: cn.craftime.popboo.Popboo
+version: '${project.version}'
+main: org.endlessmc.popboo.Popboo
 api-version: '1.14'
-authors: [ OutHimic ]
+authors: [ OutHimic, EndlessMCOrg ]
 description: 爆竹声中一命除。
+website: https://github.com/EndlessMCOrg/Popboo/
 
 commands:
   popboo:

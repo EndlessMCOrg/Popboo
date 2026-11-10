@@ -1,6 +1,6 @@
-package cn.craftime.popboo.listener;
+package org.endlessmc.popboo.listener;
 
-import cn.craftime.popboo.service.PopbooService;
+import org.endlessmc.popboo.service.PopbooService;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockExplodeEvent;

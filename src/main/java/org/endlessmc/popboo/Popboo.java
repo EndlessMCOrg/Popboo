@@ -1,16 +1,16 @@
-package cn.craftime.popboo;
+package org.endlessmc.popboo;
 
 import org.bukkit.command.PluginCommand;
 import org.bukkit.plugin.java.JavaPlugin;
 
-import cn.craftime.popboo.command.PopbooCommand;
-import cn.craftime.popboo.compat.MaterialMatcher;
-import cn.craftime.popboo.compat.SchedulerFacade;
-import cn.craftime.popboo.config.PopbooConfig;
-import cn.craftime.popboo.listener.BambooBurnListener;
-import cn.craftime.popboo.listener.BambooFuelListener;
-import cn.craftime.popboo.listener.ExplosionChainListener;
-import cn.craftime.popboo.service.PopbooService;
+import org.endlessmc.popboo.command.PopbooCommand;
+import org.endlessmc.popboo.compat.MaterialMatcher;
+import org.endlessmc.popboo.compat.SchedulerFacade;
+import org.endlessmc.popboo.config.PopbooConfig;
+import org.endlessmc.popboo.listener.BambooBurnListener;
+import org.endlessmc.popboo.listener.BambooFuelListener;
+import org.endlessmc.popboo.listener.ExplosionChainListener;
+import org.endlessmc.popboo.service.PopbooService;
 
 public final class Popboo extends JavaPlugin {
 
@@ -41,14 +41,6 @@ public final class Popboo extends JavaPlugin {
         if (service != null) {
             service.shutdown();
         }
-    }
-
-    public PopbooConfig getPopbooConfig() {
-        return popbooConfig;
-    }
-
-    public PopbooService getService() {
-        return service;
     }
 
     public void reloadPopbooConfig() {

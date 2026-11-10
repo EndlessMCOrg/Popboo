@@ -1,4 +1,4 @@
-package cn.craftime.popboo.listener;
+package org.endlessmc.popboo.listener;
 
 import org.bukkit.Material;
 import org.bukkit.block.Block;
@@ -9,7 +9,7 @@ import org.bukkit.event.block.BlockBurnEvent;
 import org.bukkit.event.block.BlockIgniteEvent;
 import org.bukkit.event.block.BlockSpreadEvent;
 
-import cn.craftime.popboo.service.PopbooService;
+import org.endlessmc.popboo.service.PopbooService;
 
 public class BambooBurnListener implements Listener {
     private final PopbooService service;
@@ -28,7 +28,6 @@ public class BambooBurnListener implements Listener {
 
     @EventHandler(ignoreCancelled = true)
     public void onIgnite(BlockIgniteEvent event) {
-        service.tryArmBurningBlock(event.getBlock());
         armAdjacent(event.getBlock());
     }
 

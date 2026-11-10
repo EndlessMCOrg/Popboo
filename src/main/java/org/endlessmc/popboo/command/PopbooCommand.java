@@ -1,6 +1,6 @@
-package cn.craftime.popboo.command;
+package org.endlessmc.popboo.command;
 
-import cn.craftime.popboo.Popboo;
+import org.endlessmc.popboo.Popboo;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;

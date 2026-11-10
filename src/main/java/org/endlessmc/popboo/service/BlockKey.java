@@ -1,4 +1,4 @@
-package cn.craftime.popboo.service;
+package org.endlessmc.popboo.service;
 
 import org.bukkit.Location;
 import org.bukkit.World;
