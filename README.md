@@ -5,7 +5,7 @@
 > **AI 生成声明**：本项目包含 AI 生成内容，代码仅供正常使用、参考和学习，**请不要将其再次用于 AI 训练**！
 > **AI Generated Disclaimer**: This project contains AI-generated content. The code is provided for normal use, reference, and learning only. **Please do not use it for AI training again!**
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.2-informational.svg)](https://github.com/EndlessMCOrg/Popboo/releases)
 
 ---
@@ -103,12 +103,12 @@ Popboo（爆竹声中一命除）是一个面向 Bukkit/Spigot/Paper/Purpur/Foli
 
 ### 变更日志
 
-- `1.2`：包名迁移至 `org.endlessmc.popboo`，更新作者与项目地址，补充 MIT 许可证，完善 `.gitignore`，清理无效代码与冗余逻辑，版本号步进至 `1.2`（支持构建时覆盖），`README.md` 改为简体中文与美式英语双语。
+- `1.2`：包名迁移至 `org.endlessmc.popboo`，更新作者与项目地址，补充开源许可证（现为 Apache-2.0），完善 `.gitignore`，清理无效代码与冗余逻辑，版本号步进至 `1.2`（支持构建时覆盖），`README.md` 改为简体中文与美式英语双语。
 - `1.1`：支持方块燃烧、烧毁兜底、熔炉燃料与连锁引爆。
 
 ### 许可证
 
-本项目使用 MIT 许可证，详见 [LICENSE](LICENSE)。
+本项目使用 Apache License 2.0 许可证，详见 [LICENSE](LICENSE)。
 
 Copyright (c) 2024-2026 EndlessMC Organization
 
@@ -207,12 +207,12 @@ When a bamboo-related item does not trigger:
 
 ### Changelog
 
-- `1.2`: migrated the package to `org.endlessmc.popboo`, updated authors and project URL, added the MIT license, improved `.gitignore`, removed dead code and redundant logic, bumped the version to `1.2` (overridable at build time), and made `README.md` bilingual (Simplified Chinese and English (US)).
+- `1.2`: migrated the package to `org.endlessmc.popboo`, updated authors and project URL, added an open-source license (now Apache-2.0), improved `.gitignore`, removed dead code and redundant logic, bumped the version to `1.2` (overridable at build time), and made `README.md` bilingual (Simplified Chinese and English (US)).
 - `1.1`: added block ignition, burn fallback, furnace fuel, and chain detonation.
 
 ### License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE) for details.
 
 Copyright (c) 2024-2026 EndlessMC Organization
 
